@@ -1,1 +1,2 @@
-print("bienvenu")
+print("bienvenu");
+print("okay");
